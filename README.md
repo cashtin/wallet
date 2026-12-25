@@ -1,4 +1,4 @@
-![Cashtin: a cash register for AI agents. Spending limits, private receipts.](assets/banner.png)
+![Cashtin: a cash register for AI agents. Spending limits, private receipts.](https://raw.githubusercontent.com/cashtin/wallet/main/assets/banner.png)
 
 # Cashtin Wallet
 
