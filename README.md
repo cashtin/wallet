@@ -1,3 +1,5 @@
+![Cashtin: a cash register for AI agents. Spending limits, private receipts.](assets/banner.png)
+
 # Cashtin Wallet
 
 A wallet for AI agents that runs on your computer. It pays APIs that charge per call over x402, and it checks your limits before it signs. The agent can spend inside the limits. It can't change them.
@@ -17,17 +19,15 @@ One command, `cashtin-wallet`, with three ways in: a command line and a local ow
 Node 20 or newer, on macOS or Linux. Windows hasn't been tested.
 
 ```sh
-npm install -g cashtin-wallet
+git clone https://github.com/cashtin/wallet.git cashtin-wallet
+cd cashtin-wallet
+npm ci
+npm run build
+npm install -g .
+cashtin-wallet                # prints the version and every command
 ```
 
-Or without npm's registry, from our site:
-
-```sh
-curl -O https://cashtin.app/wallet/cashtin-wallet-0.2.3.tgz
-curl -s https://cashtin.app/wallet/SHA256SUMS
-shasum -a 256 cashtin-wallet-0.2.3.tgz        # compare with the line above
-npm install -g ./cashtin-wallet-0.2.3.tgz
-```
+Keep the folder, the command runs from it. The npm package isn't published yet. Version 0.2.2 is also on our site as a download, with its checksum: https://cashtin.app/docs
 
 ## Set up
 
