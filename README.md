@@ -19,15 +19,10 @@ One command, `cashtin-wallet`, with three ways in: a command line and a local ow
 Node 20 or newer, on macOS or Linux. Windows hasn't been tested.
 
 ```sh
-git clone https://github.com/cashtin/wallet.git cashtin-wallet
-cd cashtin-wallet
-npm ci
-npm run build
-npm install -g .
-cashtin-wallet                # prints the version and every command
+npm install -g cashtin-wallet
 ```
 
-Keep the folder, the command runs from it. The npm package isn't published yet. Version 0.2.2 is also on our site as a download, with its checksum: https://cashtin.app/docs
+You can also download the wallet from our site, with its checksum: https://cashtin.app/docs
 
 ## Set up
 
