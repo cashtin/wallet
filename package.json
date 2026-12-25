@@ -1,0 +1,55 @@
+{
+  "name": "cashtin-wallet",
+  "version": "0.2.3",
+  "description": "Cashtin Wallet: a local wallet for AI agents. Pays x402 APIs in USDG on Robinhood Chain (USDC on Base if you turn it on), inside limits the agent cannot raise. CLI, MCP server and a local owner page.",
+  "type": "module",
+  "bin": {
+    "cashtin-wallet": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node build.mjs && node test/run-tests.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "x402",
+    "agents",
+    "mcp",
+    "wallet",
+    "robinhood-chain",
+    "usdg"
+  ],
+  "homepage": "https://cashtin.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cashtin/wallet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cashtin/wallet/issues",
+    "email": "team@cashtin.app"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "viem": "^2.58.14",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.1",
+    "typescript": "^7.0.2"
+  }
+}
